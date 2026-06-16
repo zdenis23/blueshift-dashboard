@@ -32,7 +32,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env
 
 # vercel
 .vercel
@@ -58,3 +57,7 @@ i18n.cache
 # Generated binaries
 /public/esbuild.wasm
 /public/editor-assets/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
